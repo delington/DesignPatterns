@@ -4,4 +4,7 @@ A collection of Java implementations demonstrating software design patterns thro
 
 ## Completed Puzzles
 
-- Adapter Pattern ✅
+| Pattern | Ready |
+| --- | --- |
+| Adapter | ✅ |
+| Decorator | ✅ |

@@ -1,4 +1,4 @@
-package com.delington.adapter;
+package com.delington.adapter.solution;
 
 import java.util.List;
 import java.util.Locale;
