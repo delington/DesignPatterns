@@ -8,4 +8,5 @@ A collection of Java implementations demonstrating software design patterns thro
 |-----------| --- |
 | Adapter   | ✅ |
 | Decorator | ✅ |
+| Observer  | ✅ |
 | Strategy  | ✅ |
