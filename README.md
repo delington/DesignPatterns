@@ -7,6 +7,7 @@ A collection of Java implementations demonstrating software design patterns thro
 | Pattern   | Ready |
 |-----------| --- |
 | Adapter   | ✅ |
+| Builder   | ✅ |
 | Decorator | ✅ |
 | Observer  | ✅ |
 | Strategy  | ✅ |
