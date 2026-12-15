@@ -2,7 +2,9 @@ package com.delington.factory;
 
 import com.delington.factory.csv.CsvReportJob;
 import com.delington.factory.json.JsonReportJob;
+import com.delington.factory.markdown.MarkdownReportJob;
 import com.delington.factory.xml.XmlReportJob;
+import com.delington.factory.yaml.YamlReportJob;
 
 import java.util.List;
 
@@ -12,7 +14,7 @@ public class Main {
                 new Row("Laptop", 5),
                 new Row("Phone", 12));
 
-        ReportJob csv = new CsvReportJob();
+        ReportJob csv = new CsvReportJob(';');
         csv.run(rows, "sales");
         // [LOG] Starting export
         // [FILE] sales.csv
@@ -20,6 +22,8 @@ public class Main {
         // Laptop;5
         // Phone;12
         // [LOG] Done, 2 rows
+        ReportJob csv2 = new CsvReportJob(',');
+        csv2.run(rows, "sales");
 
         new JsonReportJob().run(rows, "sales");
         // [LOG] Starting export
@@ -32,5 +36,8 @@ public class Main {
         // [FILE] sales.xml
         // <rows><row name="Laptop" qty="5"/><row name="Phone" qty="12"/></rows>
         // [LOG] Done, 2 rows
+
+        new YamlReportJob().run(rows, "sales");
+        new MarkdownReportJob().run(rows, "sales");
     }
 }

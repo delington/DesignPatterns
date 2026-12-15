@@ -5,8 +5,14 @@ import com.delington.factory.ReportJob;
 
 public class CsvReportJob extends ReportJob {
 
+    final char delimiter;
+
+    public CsvReportJob(char delimiter) {
+        this.delimiter = delimiter;
+    }
+
     @Override
     protected Exporter createExporter() {
-        return new CsvExporter(';');
+        return new CsvExporter(delimiter);
     }
 }
